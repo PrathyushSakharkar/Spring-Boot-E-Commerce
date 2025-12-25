@@ -1,0 +1,17 @@
+package com.nareshit.model;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class UserRequest {
+
+	private String emnail;
+	
+	private String firstName;
+	
+	private String lastName;
+}
